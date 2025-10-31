@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* ===== Reset ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(135deg, #0f172a, #1e293b, #3b82f6);
+      color: #e2e8f0;
+      line-height: 1.7;
+      min-height: 100vh;
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+    }
+
+    /* ===== Header ===== */
+    header {
+      text-align: center;
+      padding: 100px 20px 140px;
+      color: #fff;
+      position: relative;
+      z-index: 2;
+    }
+
+    header::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: radial-gradient(circle at 20% 20%, rgba(59, 130, 246, 0.25), transparent 70%),
+                  radial-gradient(circle at 80% 80%, rgba(14, 165, 233, 0.25), transparent 70%);
+      z-index: -1;
+      filter: blur(80px);
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      font-weight: 700;
+      letter-spacing: -0.6px;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      opacity: 0.85;
+      font-size: 1rem;
+    }
+
+    /* ===== Main Card ===== */
+    main {
+      max-width: 900px;
+      margin: -80px auto 100px;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 22px;
+      padding: 60px 70px;
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      animation: fadeUp 0.8s ease-in-out;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    main p, main li {
+      font-size: 1rem;
+      color: #e2e8f0;
+    }
+
+    main p + h2 {
+      margin-top: 40px;
+    }
+
+    h2 {
+      color: #93c5fd;
+      font-size: 1.3rem;
+      font-weight: 600;
+      margin-top: 45px;
+      margin-bottom: 12px;
+      border-left: 4px solid #3b82f6;
+      padding-left: 12px;
+      transition: all 0.3s ease;
+    }
+
+    h2:hover {
+      color: #60a5fa;
+      transform: translateX(3px);
+    }
+
+    ul {
+      list-style: none;
+      margin-left: 20px;
+    }
+
+    ul li {
+      position: relative;
+      margin-bottom: 10px;
+      padding-left: 25px;
+    }
+
+    ul li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: #3b82f6;
+      font-weight: bold;
+    }
+
+    ul ul li::before {
+      color: #60a5fa;
+    }
+
+    strong {
+      color: #fff;
+    }
+
+    a {
+      color: #60a5fa;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* ===== Divider Line ===== */
+    hr {
+      border: 0;
+      height: 1px;
+      background: linear-gradient(to right, transparent, rgba(255,255,255,0.1), transparent);
+      margin: 40px 0;
+    }
+
+    /* ===== Footer ===== */
+    footer {
+      text-align: center;
+      padding: 50px 20px;
+      font-size: 0.95rem;
+      color: #94a3b8;
+      background: rgba(0, 0, 0, 0.2);
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(15px);
+    }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2rem;
+      }
+
+      main {
+        padding: 40px 25px;
+        margin: -50px 15px 60px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Privacy Policy</h1>
+    <p>Last updated: October 22, 2025</p>
+  </header>
+
+  <main>
+    <p>At <strong>TechOS Cloud</strong>, we are committed to protecting your privacy. This Privacy Policy explains how we collect, use, and share information about you when you use our mobile app ("App"). By accessing or using our App, you agree to this Privacy Policy.</p>
+
+    <h2>Information We Collect</h2>
+    <ul>
+      <li>Information you provide directly, such as your name and email address.</li>
+      <li>Technical and usage data collected automatically to improve the App’s performance.</li>
+    </ul>
+
+    <h2>How We Use Your Information</h2>
+    <ul>
+      <li>Operate, maintain, and improve the App.</li>
+      <li>Manage your account and personalize features.</li>
+      <li>Provide customer support and ensure security.</li>
+      <li>All user data is encrypted in transit and at rest using Firebase’s secure infrastructure.</li>
+    </ul>
+
+    <h2>Third-Party Services</h2>
+    <p>We may use trusted third-party services (such as Google’s Gemini) for authentication or analytics. These providers are bound by confidentiality and cannot use your data for any other purpose.</p>
+
+    <h2>Advertising</h2>
+    <p>We do not use third-party advertising networks, display targeted ads, or sell personal information to advertisers.</p>
+
+    <h2>Data Retention and Deletion</h2>
+    <p>We retain personal information as long as your account is active or as necessary to provide our services. You can request deletion at any time by contacting us at <a href="mailto:support@techoscloud.com">support@techoscloud.com</a>. Requests will be processed promptly unless legally required to retain data.</p>
+
+    <h2>Children’s Privacy</h2>
+    <p>Our App is not intended for children under 13. We do not knowingly collect information from children. Contact us if your child has provided personal data so we can remove it.</p>
+
+    <h2>Changes to This Privacy Policy</h2>
+    <p>We may update this Privacy Policy from time to time. When we make changes, we will revise the “Last updated” date above. Continued use after updates constitutes acceptance of the revised policy.</p>
+
+    <hr>
+
+    <h2>Contact Us</h2>
+    <p>If you have questions about this Privacy Policy, contact us at:<br>
+      <a href="mailto:support@techoscloud.com">support@techoscloud.com</a>
+    </p>
+  </main>
+
+  <footer>
+    &copy; 2025 TechOS Cloud. All rights reserved.
+  </footer>
+
+</body>
+</html>
+
