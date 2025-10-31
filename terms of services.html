@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms of Service</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* ===== Reset ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(135deg, #0f172a, #1e293b, #3b82f6);
+      color: #e2e8f0;
+      line-height: 1.7;
+      min-height: 100vh;
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+    }
+
+    /* ===== Header ===== */
+    header {
+      text-align: center;
+      padding: 100px 20px 140px;
+      color: #fff;
+      position: relative;
+      z-index: 2;
+    }
+
+    header::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: radial-gradient(circle at 20% 20%, rgba(59, 130, 246, 0.25), transparent 70%),
+                  radial-gradient(circle at 80% 80%, rgba(14, 165, 233, 0.25), transparent 70%);
+      z-index: -1;
+      filter: blur(80px);
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      font-weight: 700;
+      letter-spacing: -0.6px;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      opacity: 0.85;
+      font-size: 1rem;
+    }
+
+    /* ===== Main Card ===== */
+    main {
+      max-width: 900px;
+      margin: -80px auto 100px;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 22px;
+      padding: 60px 70px;
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      animation: fadeUp 0.8s ease-in-out;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    main p, main li {
+      font-size: 1rem;
+      color: #e2e8f0;
+    }
+
+    main p + h2 {
+      margin-top: 40px;
+    }
+
+    h2 {
+      color: #93c5fd;
+      font-size: 1.3rem;
+      font-weight: 600;
+      margin-top: 45px;
+      margin-bottom: 12px;
+      border-left: 4px solid #3b82f6;
+      padding-left: 12px;
+      transition: all 0.3s ease;
+    }
+
+    h2:hover {
+      color: #60a5fa;
+      transform: translateX(3px);
+    }
+
+    ul {
+      list-style: none;
+      margin-left: 20px;
+    }
+
+    ul li {
+      position: relative;
+      margin-bottom: 10px;
+      padding-left: 25px;
+    }
+
+    ul li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: #3b82f6;
+      font-weight: bold;
+    }
+
+    ul ul li::before {
+      color: #60a5fa;
+    }
+
+    strong {
+      color: #fff;
+    }
+
+    a {
+      color: #60a5fa;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* ===== Divider Line ===== */
+    hr {
+      border: 0;
+      height: 1px;
+      background: linear-gradient(to right, transparent, rgba(255,255,255,0.1), transparent);
+      margin: 40px 0;
+    }
+
+    /* ===== Footer ===== */
+    footer {
+      text-align: center;
+      padding: 50px 20px;
+      font-size: 0.95rem;
+      color: #94a3b8;
+      background: rgba(0, 0, 0, 0.2);
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(15px);
+    }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2rem;
+      }
+
+      main {
+        padding: 40px 25px;
+        margin: -50px 15px 60px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Terms of Service</h1>
+    <p>Last updated: October 31, 2025</p>
+  </header>
+
+  <main>
+    <p>Welcome to <strong>TechOS Cloud</strong>. By accessing or using our app, you agree to these Terms of Service. Please read them carefully before continuing.</p>
+
+    <h2>1. Use of Service</h2>
+    <ul>
+      <li>You must be <strong>13 years or older</strong> to use TechOS Cloud.</li>
+      <li>The app is for <strong>personal, non-commercial cricket analysis</strong> only.</li>
+    </ul>
+
+    <h2>2. User Content</h2>
+    <ul>
+      <li>You <strong>own the videos</strong> you upload.</li>
+      <li>By uploading, you grant TechOS Cloud a <strong>limited license</strong> to analyze and display results within the app.</li>
+      <li>Do not upload:
+        <ul>
+          <li>Illegal or restricted content</li>
+          <li>Copyrighted material without permission</li>
+          <li>Harmful, hateful, or offensive material</li>
+        </ul>
+      </li>
+    </ul>
+
+    <h2>3. Prohibited Actions</h2>
+    <ul>
+      <li>No reverse-engineering, hacking, or modifying the app.</li>
+      <li>No use of bots, scrapers, or automated access tools.</li>
+      <li>No sharing or reselling of your account credentials.</li>
+    </ul>
+
+    <h2>4. Account Termination</h2>
+    <ul>
+      <li>We may <strong>suspend or delete your account</strong> if you violate these terms.</li>
+      <li>You can <strong>delete your account</strong> anytime from Settings.</li>
+    </ul>
+
+    <h2>5. Limitations</h2>
+    <ul>
+      <li>Analysis results are <strong>AI-generated</strong> and not guaranteed to be accurate.</li>
+      <li>We are <strong>not responsible</strong> for any injuries or losses based on app-generated advice.</li>
+    </ul>
+
+    <h2>6. Updates</h2>
+    <ul>
+      <li>We may update the app or these Terms at any time.</li>
+      <li>Continued use means you <strong>accept updated Terms.</strong></li>
+    </ul>
+
+    <h2>7. Governing Law</h2>
+    <p>These Terms are governed by the <strong>laws of Pakistan</strong> (or your applicable jurisdiction).</p>
+
+    <hr>
+
+    <h2>Contact</h2>
+    <p>For any questions or support, contact us at:<br>
+      <a href="mailto:support@techoscloud.com">support@techoscloud.com</a>
+    </p>
+  </main>
+
+  <footer>
+    &copy; 2025 TechOS Cloud. All rights reserved.
+  </footer>
+
+</body>
+</html>
+
